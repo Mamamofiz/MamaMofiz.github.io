@@ -3,8 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Publications - Mohammed Mofiz Uddin</title>
-    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Source+Sans+3:wght@300;400;600&display=swap" rel="stylesheet">
+    <title>Publications - M Mofiz Uddin</title>
+    <link href="https://fonts.googleapis.com/css2?family=Caladea:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
     <style>
         :root {
             --primary-bg: #fdfcf9;
@@ -25,7 +25,7 @@
         }
 
         body {
-            font-family: 'Source Sans 3', sans-serif;
+            font-family: Cambria, Caladea, Georgia, serif;
             background: var(--primary-bg);
             color: var(--text-dark);
             line-height: 1.7;
@@ -66,7 +66,7 @@
         }
 
         .logo {
-            font-family: 'Playfair Display', serif;
+            font-family: Cambria, Caladea, Georgia, serif;
             font-size: 1.5rem;
             font-weight: 700;
             color: var(--accent);
@@ -151,15 +151,26 @@
         }
 
         .profile-image {
-            width: 100%;
-            aspect-ratio: 1;
+            width: 180px;
+            height: 180px;
+            margin: 2rem auto 0;
+            border-radius: 50%;
             overflow: hidden;
+            border: 3px solid var(--accent-light);
+            box-shadow: 0 4px 14px var(--shadow);
         }
 
         .profile-image img {
             width: 100%;
             height: 100%;
             object-fit: cover;
+            object-position: center 15%;
+        }
+
+        .last-updated {
+            font-size: 0.78rem;
+            color: var(--text-light);
+            margin-left: 0.3rem;
         }
 
         .profile-info {
@@ -167,7 +178,7 @@
         }
 
         .profile-info h2 {
-            font-family: 'Playfair Display', serif;
+            font-family: Cambria, Caladea, Georgia, serif;
             font-size: 1.8rem;
             margin-bottom: 0.3rem;
             color: var(--text-dark);
@@ -248,7 +259,7 @@
         }
 
         .section-title {
-            font-family: 'Playfair Display', serif;
+            font-family: Cambria, Caladea, Georgia, serif;
             font-size: 2.5rem;
             margin-bottom: 2rem;
             color: var(--text-dark);
@@ -267,7 +278,7 @@
         }
 
         .subsection-title {
-            font-family: 'Playfair Display', serif;
+            font-family: Cambria, Caladea, Georgia, serif;
             font-size: 2rem;
             margin: 4rem 0 2rem 0;
             color: var(--text-dark);
@@ -301,7 +312,7 @@
         }
 
         .pub-title {
-            font-family: 'Playfair Display', serif;
+            font-family: Cambria, Caladea, Georgia, serif;
             font-size: 1.6rem;
             color: var(--text-dark);
             margin-bottom: 1rem;
@@ -439,12 +450,34 @@
             pointer-events: none;
             z-index: -1;
         }
+    
+        /* ---- Dark theme ---- */
+        :root { --primary-bg:#0d1117; --secondary-bg:#161b22; --card-bg:#161b22;
+                --accent:#38bdf8; --accent-light:#22d3ee;
+                --text-dark:#e6edf3; --text-mid:#b1bac4; --text-light:#7d8590;
+                --border:#30363d; --shadow:rgba(0,0,0,0.45); }
+        body { background-color:#0d1117;
+            background-image: linear-gradient(rgba(56,189,248,0.07) 1px, transparent 1px),
+                              linear-gradient(90deg, rgba(56,189,248,0.07) 1px, transparent 1px);
+            background-size: 28px 28px; }
+        body::before { display: none; }
+        nav { background: rgba(13,17,23,0.92); }
+        .profile-card, .experience-item, .project-item, .publication-item, .education-item,
+        .social-links a { background: var(--card-bg); }
+        .experience-item:hover, .project-item:hover, .publication-item:hover, .education-item:hover {
+            border-color: rgba(56,189,248,0.45); box-shadow: 0 0 18px rgba(56,189,248,0.15); }
+        .logo, .section-title { text-shadow: 0 0 12px rgba(56,189,248,0.35); }
+        .lab-link:hover { color: #7dd3fc !important; text-shadow: 0 0 10px rgba(56,189,248,0.5); }
+        .social-links a:hover { color: #0d1117; box-shadow: 0 0 12px rgba(56,189,248,0.6); }
+        .social-links a img[alt="GitHub"] { filter: invert(90%) !important; }
+        .social-links a:hover img[alt="GitHub"] { filter: invert(0%) !important; }
+        .award-badge { color: #0d1117; }
     </style>
 </head>
 <body>
     <nav>
         <div class="container">
-            <a href="index.html" class="logo">Mohammed Mofiz Uddin</a>
+            <a href="index.html" class="logo">M Mofiz Uddin</a>
             <ul>
                 <li><a href="index.html">About</a></li>
                 <li><a href="experiences.html">Experience</a></li>
@@ -461,11 +494,11 @@
                 <aside>
                     <div class="profile-card">
                         <div class="profile-image">
-                            <img src="profile-photo.jpg" alt="Mohammed Mofiz Uddin">
+                            <img src="profile-photo.jpg" alt="M Mofiz Uddin">
                         </div>
                         <div class="profile-info">
-                            <h2>Mohammed Mofiz Uddin</h2>
-                            <div class="subtitle">Robotics & Embedded Systems</div>
+                            <h2>M Mofiz Uddin</h2>
+                            <div class="subtitle">Assistive Wearables & Human-Computer Interaction</div>
                             
                             <div class="profile-details">
                                 <p>Dhaka, Bangladesh</p>
@@ -473,8 +506,8 @@
                             </div>
 
                             <div class="social-links">
-                                <a href="/cdn-cgi/l/email-protection#5c3133343d313139387231333a35266d6a6d1c3b313d3530723f3331" title="Email">✉</a>
-                                <a href="https://github.com/MamaMofiz" title="Github" target="_blank">
+                                <a href="mailto:mohammed.mofiz161@gmail.com" title="Email">✉</a>
+                                <a href="https://github.com/mmofizuddin" title="Github" target="_blank">
                                     <img src="https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/github.svg" alt="GitHub" style="width: 18px; height: 18px; filter: invert(0%);">
                                 </a>
                                 <a href="https://www.linkedin.com/in/mofizuddin/" title="LinkedIn" target="_blank">in</a>
@@ -499,7 +532,7 @@
                         <h3 class="pub-title">Comparative Analysis of PPG-Based Blood Pressure Estimation Using Lean Machine Learning on Beat-Level and Segment-Average Targets</h3>
                         <div class="pub-meta">
                             <p><strong>Conference:</strong> IEEE Engineering in Medicine and Biology Conference (EMBC) 2026</p>
-                            <p><strong>Research Lab:</strong> Mahzabeen Lab, North South University</p>
+                            <p><strong>Research Lab:</strong> HUMAIN Lab (formerly Mahzabeen Lab), North South University</p>
                         </div>
                     </div>
                 </div>
@@ -509,4 +542,8 @@
 
     <footer>
         <div class="container">
-            <p>© 2026 Mohammed Mofiz Uddin
+            <p>© 2026 M Mofiz Uddin <span class="last-updated">· Last updated: November 5, 2026</span></p>
+        </div>
+    </footer>
+</body>
+</html>
